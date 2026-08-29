@@ -1,0 +1,10 @@
+.footer{border-top:1px solid var(--border);padding:36px 0 24px;background:var(--bg-primary)}
+.foot-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:start}
+.foot-logo{font-weight:800;letter-spacing:-.04em;display:flex;align-items:center;gap:8px}
+.foot-top p{color:var(--text-secondary);font-size:13px;margin-top:8px;max-width:280px}
+.foot-nav{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--text-secondary)}
+.foot-nav a:hover{color:var(--text-primary)}
+.foot-social{display:flex;gap:8px}
+.foot-social a{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);color:var(--text-secondary);font-size:12px;font-weight:800}
+.foot-social a:hover{border-color:var(--accent);color:var(--accent)}
+.foot-bottom{margin-top:24px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--text-muted);font-size:12px}

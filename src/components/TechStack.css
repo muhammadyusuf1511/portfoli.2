@@ -1,0 +1,16 @@
+.tech{padding-top:0}
+.tech-panel{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:22px;
+  padding:26px;box-shadow:var(--shadow-card);
+  display:grid;grid-template-columns:.9fr 1.4fr;gap:24px;align-items:start;
+}
+.tech-head h3{font-size:18px;letter-spacing:-.02em}
+.tech-head p{color:var(--text-secondary);font-size:13.5px;margin-top:6px;line-height:1.6}
+.tech-groups{display:grid;gap:18px}
+.tg-title{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--text-secondary);margin-bottom:8px}
+.tg-items{display:flex;flex-wrap:wrap;gap:8px}
+.pill{
+  font-size:13px;font-weight:600;padding:8px 12px;border-radius:999px;
+  background:var(--bg-secondary);border:1px solid var(--border);color:var(--text-primary);
+}
+@media(max-width:860px){.tech-panel{grid-template-columns:1fr}}
